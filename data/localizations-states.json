@@ -1,0 +1,137 @@
+[
+  {
+    "stateId": 1,
+    "name": "Acre",
+    "abbr": "AC"
+  },
+  {
+    "stateId": 2,
+    "name": "Alagoas",
+    "abbr": "AL"
+  },
+  {
+    "stateId": 3,
+    "name": "Amazonas",
+    "abbr": "AM"
+  },
+  {
+    "stateId": 4,
+    "name": "Amapá",
+    "abbr": "AP"
+  },
+  {
+    "stateId": 5,
+    "name": "Bahia",
+    "abbr": "BA"
+  },
+  {
+    "stateId": 6,
+    "name": "Ceará",
+    "abbr": "CE"
+  },
+  {
+    "stateId": 7,
+    "name": "Distrito Federal",
+    "abbr": "DF"
+  },
+  {
+    "stateId": 8,
+    "name": "Espírito Santo",
+    "abbr": "ES"
+  },
+  {
+    "stateId": 9,
+    "name": "Goiás",
+    "abbr": "GO"
+  },
+  {
+    "stateId": 10,
+    "name": "Maranhão",
+    "abbr": "MA"
+  },
+  {
+    "stateId": 11,
+    "name": "Minas Gerais",
+    "abbr": "MG"
+  },
+  {
+    "stateId": 12,
+    "name": "Mato Grosso do Sul",
+    "abbr": "MS"
+  },
+  {
+    "stateId": 13,
+    "name": "Mato Grosso",
+    "abbr": "MT"
+  },
+  {
+    "stateId": 14,
+    "name": "Pará",
+    "abbr": "PA"
+  },
+  {
+    "stateId": 15,
+    "name": "Paraíba",
+    "abbr": "PB"
+  },
+  {
+    "stateId": 16,
+    "name": "Pernambuco",
+    "abbr": "PE"
+  },
+  {
+    "stateId": 17,
+    "name": "Piauí",
+    "abbr": "PI"
+  },
+  {
+    "stateId": 18,
+    "name": "Paraná",
+    "abbr": "PR"
+  },
+  {
+    "stateId": 19,
+    "name": "Rio de Janeiro",
+    "abbr": "RJ"
+  },
+  {
+    "stateId": 20,
+    "name": "Rio Grande do Norte",
+    "abbr": "RN"
+  },
+  {
+    "stateId": 21,
+    "name": "Rondônia",
+    "abbr": "RO"
+  },
+  {
+    "stateId": 22,
+    "name": "Roraima",
+    "abbr": "RR"
+  },
+  {
+    "stateId": 23,
+    "name": "Rio Grande do Sul",
+    "abbr": "RS"
+  },
+  {
+    "stateId": 24,
+    "name": "Santa Catarina",
+    "abbr": "SC"
+  },
+  {
+    "stateId": 25,
+    "name": "Sergipe",
+    "abbr": "SE"
+  },
+  {
+    "stateId": 26,
+    "name": "São Paulo",
+    "abbr": "SP"
+  },
+  {
+    "stateId": 27,
+    "name": "Tocantins",
+    "abbr": "TO"
+  }
+]
